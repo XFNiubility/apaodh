@@ -1,5 +1,6 @@
 {
-  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/326f2833385138a542d6eb3760e45116.png;md5;5580e7c8665ec3b651c2d3e9ec058f9d",
+  "spider": "https://zl.wpscdn.cn/2026/11/25/space_img/ea7e41c1-e77d-4ca0-8dd0-5e3e5e82ebda.png;md5;26e0715fb40db4bb6aa0b53522db8d72",
+  "logo": "https://i.guancha.cn/bbs/2026/10/31/20261031121318i8530aef7.jpg",
   "wallpaper": "https://www.yumus.cn/api/?brand=360&type=0",
   "lives": [
     {
@@ -67,16 +68,25 @@
       "ext": "ewogICJzaXRlX3VybHMiOiBbCiAgICAiaHR0cHM6Ly93d3cud29nZy5saXZlIiwKICAgICJodHRwczovL3dvZ2dwYW4uMzMzMjMyLnh5ei8iLAogICAgImh0dHBzOi8vd3d3LndvZ2cubmV0IgogIF0sCiAgInRva2VuIjogIiIsCiAgInVjQ29va2llIjogIiIsCiAgInF1YXJrQ29va2llIjogIiIKfQ=="
     },
     {
-      "key": "咖啡·短剧",
-      "name": "☕️果果┃短剧",
+      "key": "cy_hetunmanju",
+      "name": "🐡河豚┃漫剧",
       "type": 3,
-      "api": "csp_KaFeiDJ",
+      "api": "csp_HetunManju",
+      "group": "短剧",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "红果·短剧",
+      "name": "🍒红果┃短剧",
+      "type": 3,
+      "api": "csp_HongGuo",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1,
-      "lang": "ds",
-      "genre": "短剧",
       "ext": {
+        "danmu": true,
         "danmu_api": "https://dm.211.li/nonay"
       }
     },
@@ -123,6 +133,16 @@
       "ext": ""
     },
     {
+      "key": "cy_yunzhenxiang",
+      "name": "🦶帧享┃影视",
+      "type": 3,
+      "api": "csp_YunZhenXiang",
+      "group": "综合影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "mtq",
       "name": "🍊太奇┃影视",
       "type": 3,
@@ -145,20 +165,6 @@
       "ext": {
         "rotate_device": 1,
         "auto_fallback": 1
-      }
-    },
-    {
-      "key": "JuXiaFan",
-      "name": "🍚下饭┃影视",
-      "type": 3,
-      "api": "csp_JuXiaFan",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": {
-        "site": "http://jumianfei.com",
-        "danmu": true,
-        "danmu_api": "https://dm.211.li/nonay"
       }
     },
     {
@@ -347,17 +353,6 @@
       }
     },
     {
-      "key": "Shipu",
-      "name": "🥘AI漫剧┃漫剧",
-      "type": 3,
-      "api": "csp_Shipu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 15,
-      "ext": {}
-    },
-    {
       "key": "直播",
       "name": "📺电视┃直播",
       "type": 3,
@@ -497,10 +492,10 @@
       "key": "橘子",
       "name": "🍊橘子┃影视",
       "type": 3,
-      "api": "csp_AppDramaV5",
+      "api": "csp_AppDrama",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
+      "filterable": 0,
       "ext": {
         "appName": "橘汁",
         "commonKey": "ed5fdsgucxumegqa",

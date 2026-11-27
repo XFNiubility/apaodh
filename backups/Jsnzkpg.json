@@ -48,11 +48,6 @@
       "url": "https://baizhan.445569.xyz/live.m3u"
     },
     {
-      "name": "👖裤佬YY直播",
-      "type": 0,
-      "url": "https://yy.445569.xyz/live.m3u"
-    },
-    {
       "name": "👖裤佬Twitch直播",
       "type": 0,
       "url": "https://twitch.445569.xyz/live.m3u"
@@ -66,11 +61,6 @@
       "name": "🍿咪咕TV直播",
       "type": 0,
       "url": "https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA"
-    },
-    {
-      "name": "🍿地方台直播",
-      "type": 1,
-      "url": "https://sd.shandong.bbroot.com/xk/zb.txt"
     }
   ],
   "sites": [
@@ -240,8 +230,9 @@
       "key": "25",
       "name": "👖戏曲",
       "type": 3,
-      "api": "https://iduo.us.ci/gt/leevi0709/one/main/js/drpy2.min.js",
-      "ext": "https://iduo.us.ci/gt/leevi0709/one/main/js/戏曲大全.js"
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/js/drpy2.min.js",
+      "changeable": 0,
+      "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/js1/分享xq.js"
     },
     {
       "key": "测试专用",
