@@ -6,61 +6,6 @@
       "name": "👖裤佬IPTV直播",
       "type": 0,
       "url": "https://iptv.445569.xyz/live.m3u"
-    },
-    {
-      "name": "👖裤佬体育直播",
-      "type": 0,
-      "url": "https://jsnzkpg.de5.net/all.m3u"
-    },
-    {
-      "name": "👖裤佬抖音直播",
-      "type": 0,
-      "url": "https://douyin.445569.xyz/live.m3u"
-    },
-    {
-      "name": "👖裤佬快手直播",
-      "type": 0,
-      "url": "https://kuaishou.445569.xyz/list.m3u"
-    },
-    {
-      "name": "👖裤佬虎牙直播",
-      "type": 0,
-      "url": "https://yahu.445569.xyz/live.m3u"
-    },
-    {
-      "name": "👖裤佬斗鱼直播",
-      "type": 0,
-      "url": "https://douyu.445569.xyz/live.m3u"
-    },
-    {
-      "name": "👖裤佬酷狗直播",
-      "type": 0,
-      "url": "https://kugou.445569.xyz/live.m3u"
-    },
-    {
-      "name": "👖裤佬来疯直播",
-      "type": 0,
-      "url": "https://laifeng.445569.xyz/live.m3u"
-    },
-    {
-      "name": "👖裤佬百战直播",
-      "type": 0,
-      "url": "https://baizhan.445569.xyz/live.m3u"
-    },
-    {
-      "name": "👖裤佬Twitch直播",
-      "type": 0,
-      "url": "https://twitch.445569.xyz/live.m3u"
-    },
-    {
-      "name": "👖裤佬TikTok直播",
-      "type": 0,
-      "url": "https://tiktok.445569.xyz/live.m3u"
-    },
-    {
-      "name": "🍿咪咕TV直播",
-      "type": 0,
-      "url": "https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA"
     }
   ],
   "sites": [
@@ -91,7 +36,7 @@
       "key": "3",
       "name": "👖体育",
       "type": 1,
-      "api": "https://jsnzkpg.de5.net/t4.json"
+      "api": "https://ty.jsnzkpg.de5.net/t4.json"
     },
     {
       "key": "4",
@@ -156,39 +101,45 @@
     },
     {
       "key": "13",
+      "name": "👖MV",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/192d420e.py"
+    },
+    {
+      "key": "14",
       "name": "👖4k",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/af676592.py"
     },
     {
-      "key": "14",
+      "key": "15",
       "name": "👖APP",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/77cec76a.py"
     },
     {
-      "key": "15",
+      "key": "16",
       "name": "👖PY",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/e1aeef83.py"
     },
     {
-      "key": "16",
+      "key": "17",
       "name": "👖JS",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/f7b46c7f.js"
     },
     {
-      "key": "17",
+      "key": "18",
       "name": "👖PHP",
       "type": 4,
       "api": "http://jiduo.3116598.xyz/PHP/pkty.php"
     },
     {
-      "key": "18",
+      "key": "t4",
       "name": "👖T4",
       "type": 4,
-      "api": "https://banyeomni.780420.xyz:17777/api/tvbox/source/2097848348508688384?token=banye666"
+      "api": "http://8.134.205.252:39466/pz/sx4k.php/api.php/provide/vod/?ac=list"
     },
     {
       "key": "19",
@@ -233,6 +184,18 @@
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/js/drpy2.min.js",
       "changeable": 0,
       "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/js1/分享xq.js"
+    },
+    {
+      "key": "26",
+      "name": "👖课堂",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/f7921d29.py"
+    },
+    {
+      "key": "27",
+      "name": "👖广东",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/06370ddf.py"
     },
     {
       "key": "测试专用",

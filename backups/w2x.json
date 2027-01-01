@@ -1,5 +1,5 @@
 {
-  "spider": "http://oss4liview.moji.com/thd_file/2026/11/26/51ee39d57065aba54aeb3b13ec328da6.jpg;md5;b0f6090aaf39b01168acc99e73950e4c",
+  "spider": "http://oss4liview.moji.com/thd_file/2026/12/31/6a22c7422ce04211a44f0d7e1dbc50b5.jpg;md5;a04d6d7aaf9256629c06116f457d8901",
   "wallpaper": "https://www.loliapi.com/acg/",
   "logo": "https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/3CEAE9E_773_wexfnw_20250911190012684newMediaFile.gif",
   "sites": [
@@ -16,7 +16,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261126】🐮",
+      "name": "🐮【更新日期:20261231】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -212,6 +212,15 @@
       "changeable": 0
     },
     {
+      "key": "WexAiGuLu",
+      "name": "💥咕噜┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiGuLuGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
       "key": "WexAiDuBoKu",
       "name": "💥独播┃秒播💥",
       "type": 3,
@@ -252,6 +261,24 @@
       "name": "💥贱片┃秒播💥",
       "type": 3,
       "api": "csp_WexAiJianPianGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "WexAiPingGuo",
+      "name": "💥苹果┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiPingGuoGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "WexAiJuZhi",
+      "name": "💥橘汁┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiJuZhiGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0
@@ -396,14 +423,6 @@
       "changeable": 0
     },
     {
-      "key": "LiveAiBiLi",
-      "name": "🅱️哔哩┃直播🅱️",
-      "type": 3,
-      "api": "csp_LiveAiBiLiGuard",
-      "searchable": 1,
-      "changeable": 0
-    },
-    {
       "key": "ManJuAiHongGuo",
       "name": "🍉漫短┃小红🍉",
       "type": 3,
@@ -493,6 +512,14 @@
       "changeable": 0
     },
     {
+      "key": "AnimeVivyTV",
+      "name": "🤡微微┃动漫🤡",
+      "type": 3,
+      "api": "csp_AnimeVivyTVGuard",
+      "searchable": 1,
+      "changeable": 0
+    },
+    {
       "key": "AnimeXiFan",
       "name": "🤡稀饭┃动漫🤡",
       "type": 3,
@@ -513,6 +540,14 @@
       "name": "🤡魔都┃动漫🤡",
       "type": 3,
       "api": "csp_AnimeAiMoDuGuard",
+      "searchable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "BookYunTing",
+      "name": "🎃‍小云┃听书🎃",
+      "type": 3,
+      "api": "csp_BookYunTingGuard",
       "searchable": 1,
       "changeable": 0
     },

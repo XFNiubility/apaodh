@@ -1,5 +1,5 @@
 {
-  "spider": "https://zl.wpscdn.cn/2026/11/25/space_img/ea7e41c1-e77d-4ca0-8dd0-5e3e5e82ebda.png;md5;26e0715fb40db4bb6aa0b53522db8d72",
+  "spider": "https://file.ljcdn.com/psd-sinan-file/prod/appeal_evidence/BA9025BBD0F64A35847B7758B8415608/dWczbg.jar;md5;5b972afc26d2de7f2ba068a2bcdc07f6",
   "logo": "https://i.guancha.cn/bbs/2026/10/31/20261031121318i8530aef7.jpg",
   "wallpaper": "https://www.yumus.cn/api/?brand=360&type=0",
   "lives": [
@@ -49,7 +49,7 @@
       "ext": {
         "site_urls": [
           "https://www.hjzhencai.top",
-          "https://www.huanjuanwp.shop",
+          "https://www.panhuajuan.cc",
           "https://www.aihuajuan.top"
         ],
         "danmu": true,
@@ -103,26 +103,6 @@
       }
     },
     {
-      "key": "AppV7_Fz",
-      "name": "🐷猪猪┃影视",
-      "type": 3,
-      "api": "csp_AppV7",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "AppV7Fz"
-    },
-    {
-      "key": "AppV7_Zjdr",
-      "name": "📺追剧┃影视",
-      "type": 3,
-      "api": "csp_AppV7",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "AppV7Zjdr"
-    },
-    {
       "key": "AppV7_Dsx",
       "name": "📦师兄┃影视",
       "type": 3,
@@ -133,14 +113,14 @@
       "ext": ""
     },
     {
-      "key": "cy_yunzhenxiang",
-      "name": "🦶帧享┃影视",
+      "key": "MaiTian",
+      "name": "🌾麦田┃影视",
       "type": 3,
-      "api": "csp_YunZhenXiang",
-      "group": "综合影视",
+      "api": "csp_MaiTian",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 1,
+      "changeable": 0
     },
     {
       "key": "mtq",
@@ -165,24 +145,6 @@
       "ext": {
         "rotate_device": 1,
         "auto_fallback": 1
-      }
-    },
-    {
-      "key": "tvb_yunbo",
-      "name": "🌐云播┃影视",
-      "type": 3,
-      "api": "csp_HiApp",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "api_base": "http://app.tuxianimg.com/api/vod/",
-        "aes_key": "MickwrKuMickwrKu",
-        "aes_iv": "MickwrKuMickwrKu",
-        "platform": "android",
-        "referer": "http://app.tuxianimg.com/",
-        "danmu": true,
-        "danmu_api": "https://dm.211.li/nonay"
       }
     },
     {
@@ -227,13 +189,33 @@
       }
     },
     {
-      "key": "dyx",
-      "name": "🦸影侠┃影视",
+      "key": "Mhdy",
+      "name": "🎬猎手┃影视",
       "type": 3,
-      "api": "csp_DianYingXia",
+      "api": "csp_Mhdy",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1,
+      "timeout": 20,
+      "ext": ""
+    },
+    {
+      "key": "Mahua",
+      "name": "🍡麻花┃1080P",
+      "type": 3,
+      "api": "csp_Mahua",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "YunYun",
+      "name": "💠云韵┃1080P",
+      "type": 3,
+      "api": "csp_YunYun",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "dongpian",
@@ -272,7 +254,7 @@
       "key": "Gz360",
       "name": "🌻瓜子┃影视",
       "type": 3,
-      "api": "csp_Gz360",
+      "api": "csp_GuaZi",
       "searchable": 1,
       "quickSearch": 0,
       "timeout": 12,
@@ -299,6 +281,50 @@
         "danmu": true,
         "danmu_api": "https://dm.211.li/nonay"
       }
+    },
+    {
+      "key": "hanju",
+      "name": "🇰🇷韩剧┃影视",
+      "type": 3,
+      "api": "csp_HanJuTV",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 12,
+      "ext": {
+        "url": "https://hxqapi.hiyun.tv"
+      }
+    },
+    {
+      "key": "JpysWorld",
+      "name": "🌏金牌┃1080P",
+      "type": 3,
+      "api": "csp_Jpys",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "site": "https://yvyeigh.com",
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      }
+    },
+    {
+      "key": "AiZj",
+      "name": "📺爱追剧┃追剧",
+      "type": 3,
+      "api": "csp_AiZj",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "NiuFan",
+      "name": "🐂牛番┃动漫",
+      "type": 3,
+      "api": "csp_NiuFan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "xifan",
@@ -527,6 +553,20 @@
         "danmu": true,
         "danmu_api": "https://dm.211.li/nonay"
       }
+    },
+    {
+      "key": "YueTing",
+      "name": "🎧悦听┃音乐听书",
+      "type": 3,
+      "api": "csp_YueTing",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "style": {
+        "type": "oval",
+        "ratio": 1
+      },
+      "ext": {}
     },
     {
       "key": "tingshijie",

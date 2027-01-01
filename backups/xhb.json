@@ -1,5 +1,5 @@
 {
-  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;7baf7e18fdecd961ac253a27c660d5aa",
+  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;24849458549d50a6b58e5d7f28b20355",
   "wallpaper": "https://xn--11x805d.xn--4kq62z5rby2qupq9ub.xyz/",
   "warningText": "仅作学习交流测试使用，配置或下载后请于24小时之内删除",
   "lives": [
@@ -36,7 +36,6 @@
       "name": "网弹|设置",
       "type": 3,
       "api": "csp_ConfigCAT",
-      "searchable": 0,
       "changeable": 0,
       "indexs": 0,
       "style": {
@@ -64,9 +63,6 @@
       "name": "B站|影视",
       "type": 3,
       "api": "csp_HBBiliYSCAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 1.618
@@ -77,9 +73,16 @@
       "name": "B站|点播",
       "type": 3,
       "api": "csp_BiliCAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1,
+      "style": {
+        "type": "rect",
+        "ratio": 1.618
+      }
+    },
+    {
+      "key": "acfun",
+      "name": "A站|点播",
+      "type": 3,
+      "api": "csp_HBACFunCAT",
       "style": {
         "type": "rect",
         "ratio": 1.618
@@ -90,9 +93,6 @@
       "name": "虎牙|直播",
       "type": 3,
       "api": "csp_HBLiveAiCAT",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "ext": "DyouXDg+VUg="
     },
     {
@@ -100,9 +100,6 @@
       "name": "斗鱼|直播",
       "type": 3,
       "api": "csp_HBLiveAiCAT",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "ext": "NCVBWAQ3PUg="
     },
     {
@@ -110,9 +107,6 @@
       "name": "哔哩|直播",
       "type": 3,
       "api": "csp_HBLiveAiCAT",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "ext": "Nw8UGgA+VUg="
     },
     {
@@ -121,8 +115,6 @@
       "type": 3,
       "api": "csp_HBOttLiveCAT",
       "playerType": 1,
-      "searchable": 1,
-      "quickSearch": 1,
       "ext": "https://sub.ottiptv.cc/huyayqk.m3u"
     },
     {
@@ -131,8 +123,6 @@
       "type": 3,
       "api": "csp_HBOttLiveCAT",
       "playerType": 1,
-      "searchable": 1,
-      "quickSearch": 1,
       "ext": "https://sub.ottiptv.cc/douyuyqk.m3u"
     },
     {
@@ -141,8 +131,6 @@
       "type": 3,
       "api": "csp_HBOttLiveCAT",
       "playerType": 1,
-      "searchable": 1,
-      "quickSearch": 1,
       "ext": "https://sub.ottiptv.cc/yylunbo.m3u"
     },
     {
@@ -179,7 +167,7 @@
       "playerType": 2,
       "api": "csp_WoggCAT",
       "ext": {
-        "site": "https://wogg.xxooo.cf/"
+        "site": "https://woggpan.888484.xyz/"
       }
     },
     {
@@ -193,13 +181,13 @@
       }
     },
     {
-      "key": "至臻",
-      "name": "至臻|4k网盘",
+      "key": "蜡笔",
+      "name": "蜡笔|4k网盘",
       "type": 3,
       "playerType": 2,
       "api": "csp_MoggCAT",
       "ext": {
-        "site": "https://mihdr.top/"
+        "site": "https://www.mmpanpan.site/"
       }
     },
     {
@@ -223,13 +211,13 @@
       }
     },
     {
-      "key": "米",
-      "name": "小米|4k网盘",
+      "key": "八零",
+      "name": "八零|4k网盘",
       "type": 3,
       "playerType": 2,
       "api": "csp_MoggCAT",
       "ext": {
-        "site": "http://xiaomi666.fun"
+        "site": "http://woog.nxog.eu.org/"
       }
     },
     {
@@ -247,42 +235,9 @@
       "name": "粤迷|软件",
       "type": 3,
       "api": "csp_HBMaiDuiDuiCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 1.618
-      }
-    },
-    {
-      "key": "miaokan",
-      "name": "秒看|软件",
-      "type": 3,
-      "api": "csp_HBmiaoKanCAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1
-    },
-    {
-      "key": "mahu",
-      "name": "马猴|软件",
-      "type": 3,
-      "api": "csp_HBApp3QCAT",
-      "searchable": 1,
-      "quickSearch": 1,
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      },
-      "ext": {
-        "host": "https://skykb.com",
-        "finger": "SF-A962FEC75DA28D7514F2A16580334272A78AC0A8429F10C94F47C1BAFC876E3F",
-        "updateId": "43c1ef69-3748-aaeb-317f-c621c77653ee",
-        "deviceBrand": "vivo",
-        "deviceModel": "V2309A",
-        "pkg": "com.damahou.tv",
-        "sk": "SK-woniu-thanks",
-        "ver": "1"
       }
     },
     {
@@ -290,8 +245,6 @@
       "name": "布布|软件",
       "type": 3,
       "api": "csp_HBYunDuoCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -302,8 +255,6 @@
       "name": "天堂|软件",
       "type": 3,
       "api": "csp_HBAppDramaCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "ext": {
         "host": "http://122.228.193.211:18008",
         "pkg": "com.dytiantang.one",
@@ -325,8 +276,6 @@
       "name": "苹果|软件",
       "type": 3,
       "api": "csp_HBAppDramaCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "ext": {
         "host": "http://122.228.193.211:18008",
         "pkg": "com.juechufsh.android.xpg1",
@@ -348,8 +297,6 @@
       "name": "华谊|软件",
       "type": 3,
       "api": "csp_HBAppDramaCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "ext": {
         "host": "http://43.240.158.154:18004",
         "pkg": "com.lxf.sncgtzxyx",
@@ -371,8 +318,6 @@
       "name": "橘汁|软件",
       "type": 3,
       "api": "csp_HBAppDramaCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "ext": {
         "host": "http://juziapp.hzhcbkj.cn",
         "pkg": "com.asjdhjhd.mgd.p3",
@@ -391,31 +336,10 @@
       }
     },
     {
-      "key": "lanying",
-      "name": "蓝鹰|软件",
-      "type": 3,
-      "api": "csp_HBAppQiCAT",
-      "searchable": 0,
-      "filterable": 1,
-      "ext": {
-        "url": "http://103.217.190.91:5566",
-        "dataKey": "hagYExMdMkeWfemK",
-        "dataIv": "hagYExMdMkeWfemK",
-        "init": "initV122",
-        "ua": "okhttp/3.10.0"
-      },
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      }
-    },
-    {
       "key": "lanniao",
       "name": "蓝鸟|软件",
       "type": 3,
       "api": "csp_HBAppQiCAT",
-      "searchable": 0,
-      "filterable": 1,
       "ext": {
         "site": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt",
         "dataKey": "oW5UxZ5kWVr1DI69",
@@ -433,9 +357,6 @@
       "name": "韩圈|软件",
       "type": 3,
       "api": "csp_HBHanQuanCAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -446,9 +367,6 @@
       "name": "剧圈|软件",
       "type": 3,
       "api": "csp_HBApp99CAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1,
       "ext": {
         "host": "http://124.221.3.182:19987/app/bn",
         "name": "剧圈圈",
@@ -467,9 +385,6 @@
       "name": "半日|软件",
       "type": 3,
       "api": "csp_HBApp99CAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1,
       "ext": {
         "host": "http://103.217.190.91:19987/app/bn",
         "name": "半日闲",
@@ -478,19 +393,6 @@
         "buildNumber": "2001",
         "buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
       },
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      }
-    },
-    {
-      "key": "hema",
-      "name": "河马|软件",
-      "type": 3,
-      "api": "csp_HBHeMaCAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -519,19 +421,10 @@
       "type": 3
     },
     {
-      "key": "HBBaoHuo",
-      "api": "csp_HBBaoHuoCAT",
-      "name": "火火|软件",
-      "type": 3
-    },
-    {
       "key": "shixiong",
       "api": "csp_HBShiXiongCAT",
       "name": "师兄|软件",
-      "type": 3,
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1
+      "type": 3
     },
     {
       "key": "HBYiQi",
@@ -561,7 +454,6 @@
       "key": "灵虎",
       "name": "灵虎|软件",
       "type": 3,
-      "searchable": 1,
       "changeable": 1,
       "api": "csp_HBgetappCAT",
       "ext": {
@@ -581,28 +473,13 @@
       "key": "fanqie",
       "name": "番茄|软件",
       "type": 3,
-      "api": "csp_HBFanQieCAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1
-    },
-    {
-      "key": "juxiafan",
-      "name": "剧下|软件",
-      "type": 3,
-      "api": "csp_HBJXFCAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1
+      "api": "csp_HBFanQieCAT"
     },
     {
       "key": "nangua",
       "name": "南瓜|软件",
       "type": 3,
       "api": "csp_HBLanLanCAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1,
       "ext": {
         "appId": "10003",
         "verCode": 58,
@@ -628,27 +505,13 @@
       "name": "荐片|软件",
       "type": 3,
       "api": "csp_JianpianCAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1,
       "ext": "https://zxfmj.com/"
-    },
-    {
-      "key": "xingying",
-      "name": "星影|软件",
-      "type": 3,
-      "api": "csp_HBXingYingCAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1
     },
     {
       "key": "xsx",
       "name": "视讯|软件",
       "type": 3,
       "api": "csp_HBXinShiXunCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -659,9 +522,6 @@
       "name": "秒播|软件",
       "type": 3,
       "api": "csp_HBMiNOCAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -672,8 +532,6 @@
       "name": "懂片|软件",
       "type": 3,
       "api": "csp_HBDongPianCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -684,8 +542,6 @@
       "name": "杜北|软件",
       "type": 3,
       "api": "csp_HBDubkCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -696,9 +552,6 @@
       "name": "河豚|软件",
       "type": 3,
       "api": "csp_HBAppDramaCAT",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "ext": {
         "host": "",
         "pkg": "com.djlxxl.xcydzkj",
@@ -720,21 +573,6 @@
       "name": "看剧|软件",
       "type": 3,
       "api": "csp_HBKanJuAICAT",
-      "searchable": 1,
-      "quickSearch": 1,
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      }
-    },
-    {
-      "key": "xinyun",
-      "name": "新云|软件",
-      "type": 3,
-      "api": "csp_HBXinYunCAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -745,34 +583,23 @@
       "name": "云播|软件",
       "type": 3,
       "api": "csp_HBAppYBCAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
       }
     },
     {
-      "key": "weilai",
-      "name": "未来|软件",
+      "key": "appfox",
+      "name": "快映|软件",
       "type": 3,
-      "api": "csp_HBAppWLCAT",
-      "searchable": 1,
-      "quickSearch": 1,
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      }
+      "api": "csp_HBAppFoxCAT",
+      "ext": "https://www.pjb777.top/ky4kbgq7b273.json"
     },
     {
       "key": "appv7dsx",
       "name": "大师|软件",
       "type": 3,
       "api": "csp_HBAppV7CAT",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "ext": "Pzo6HjcFDDABUgkM"
     },
     {
@@ -780,9 +607,6 @@
       "name": "粉猪|软件",
       "type": 3,
       "api": "csp_HBAppV7CAT",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "ext": "Pzo6HjcFDDIHBlMM"
     },
     {
@@ -790,9 +614,6 @@
       "name": "追剧|软件",
       "type": 3,
       "api": "csp_HBAppV7CAT",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "ext": "Pzo6HjcFDBQDDDxI"
     },
     {
@@ -800,9 +621,6 @@
       "name": "柚子|软件",
       "type": 3,
       "api": "csp_HBAppV7CAT",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "ext": "Pzo6HjcFDCwHOQEM"
     },
     {
@@ -810,9 +628,6 @@
       "name": "太奇|软件",
       "type": 3,
       "api": "csp_HBAppV7CAT",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "ext": "Pzo6HjcFDDsGKSsM"
     },
     {
@@ -820,9 +635,6 @@
       "name": "零七|软件",
       "type": 3,
       "api": "csp_HBAppV7CAT",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "ext": "Pzo6HjcFDDgAKSsM"
     },
     {
@@ -830,18 +642,106 @@
       "name": "黄人|软件",
       "type": 3,
       "api": "csp_HBAppV7CAT",
+      "ext": "Pzo6HjcFDCwDKScM"
+    },
+    {
+      "key": "王子",
+      "name": "王子|软件",
+      "type": 3,
+      "api": "csp_HBgetappCAT",
+      "ext": {
+        "host": "https://app.95112475.xyz",
+        "appkey": "5a9w6x58dsq6z3a6",
+        "appiv": "5a9w6x58dsq6z3a6"
+      }
+    },
+    {
+      "key": "茉莉Get",
+      "name": "茉莉|软件",
+      "type": 3,
+      "api": "csp_HBgetappCAT",
+      "ext": {
+        "host": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt",
+        "appkey": "88689667dce61725",
+        "appiv": "88689667dce61725"
+      }
+    },
+    {
+      "key": "jpys",
+      "name": "金牌|软件",
+      "type": 3,
+      "api": "csp_HBXinShiXunCAT",
+      "ext": "{\"name\":\"金牌\",\"host\":\"https://y2s52n7.com,https://www.sunnafh.com,https://m.sunnafh.com\"}"
+    },
+    {
+      "key": "gulu",
+      "name": "咕噜|软件",
+      "type": 3,
+      "api": "csp_HBGuLuCAT"
+    },
+    {
+      "key": "wencai",
+      "name": "文才|软件",
+      "type": 3,
+      "api": "csp_HBXinShiXunCAT",
+      "ext": "{\"name\":\"文才\",\"host\":\"https://www.sizhengxt.com\"}"
+    },
+    {
+      "key": "huangya",
+      "name": "黄鸭|软件",
+      "type": 3,
+      "api": "csp_HBHuangYaCAT"
+    },
+    {
+      "key": "jumi",
+      "name": "剧迷|软件",
+      "type": 3,
+      "api": "csp_HBJumiTvCAT",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "ext": "Pzo6HjcFDCwDKScM"
+      "filterable": 1
+    },
+    {
+      "key": "shandian",
+      "name": "闪电|软件",
+      "type": 3,
+      "api": "csp_HBYueYueCAT"
+    },
+    {
+      "key": "tiane",
+      "name": "天鹅|软件",
+      "type": 3,
+      "api": "csp_HBAppTeCAT"
+    },
+    {
+      "key": "xingmeng",
+      "name": "星梦|软件",
+      "type": 3,
+      "api": "csp_HBAppGetCAT"
+    },
+    {
+      "key": "kanjume",
+      "name": "看么|软件",
+      "type": 3,
+      "api": "csp_HBKanJuMeCAT"
+    },
+    {
+      "key": "muqi",
+      "name": "幕启|软件",
+      "type": 3,
+      "api": "csp_HBMuQiCAT"
+    },
+    {
+      "key": "xiqudd",
+      "name": "戏曲多多|戏曲",
+      "type": 3,
+      "api": "csp_HBAppLYCAT"
     },
     {
       "key": "hemabook",
       "name": "河马|听书",
       "type": 3,
       "api": "csp_HBAudioBookCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "ext": "DyUuHTg+VUg="
     },
     {
@@ -849,25 +749,43 @@
       "name": "红果|听书",
       "type": 3,
       "api": "csp_HBHongGuoCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "ext": "DyVBHDtdDEQAUyRHDFALVA=="
     },
     {
       "key": "yueting",
       "name": "悦听|听书",
       "type": 3,
-      "api": "csp_HBYouTingCAT",
-      "searchable": 0,
-      "quickSearch": 0
+      "api": "csp_HBYouTingCAT"
+    },
+    {
+      "key": "tingjinxia",
+      "name": "堇夏|听书",
+      "type": 3,
+      "api": "csp_HBTingJinxiaCAT"
+    },
+    {
+      "key": "bokan",
+      "name": "博看|听书",
+      "type": 3,
+      "api": "csp_HBTingBokanCAT"
+    },
+    {
+      "key": "qtfm",
+      "name": "蜻蜓FM|听书",
+      "type": 3,
+      "api": "csp_HBQingtingFMCAT"
+    },
+    {
+      "key": "yunting",
+      "name": "云听|听书",
+      "type": 3,
+      "api": "csp_HBBookYunTingCAT"
     },
     {
       "key": "sikv",
       "name": "四K|网站",
       "type": 3,
       "api": "csp_HB4KMovieCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -878,9 +796,16 @@
       "name": "看客|网站",
       "type": 3,
       "api": "csp_HBseeSeeCAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1,
+      "style": {
+        "type": "rect",
+        "ratio": 0.75
+      }
+    },
+    {
+      "key": "changzhang",
+      "name": "厂长|网站",
+      "type": 3,
+      "api": "csp_ChangZhangCAT",
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -902,8 +827,6 @@
       "key": "鼻涕",
       "name": "大鼻涕|网站",
       "type": 3,
-      "searchable": 1,
-      "quickSearch": 1,
       "api": "csp_WexbttwoCAT"
     },
     {
@@ -1040,17 +963,6 @@
       }
     },
     {
-      "key": "雷静",
-      "name": "雷静|网站",
-      "type": 3,
-      "playerType": 2,
-      "api": "csp_HBleiJingCAT",
-      "ext": {
-        "tyitoken": "http://127.0.0.1:9978/file/HBTV/tyitoken.txt",
-        "leijck": ""
-      }
-    },
-    {
       "key": "小猫",
       "name": "小猫|网站",
       "type": 3,
@@ -1095,16 +1007,7 @@
       "key": "kaixin",
       "name": "开心|网站",
       "type": 3,
-      "api": "csp_HBZhenLangCAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1
-    },
-    {
-      "key": "土豆",
-      "name": "土豆|网站",
-      "type": 3,
-      "api": "csp_HBtdouCAT"
+      "api": "csp_HBZhenLangCAT"
     },
     {
       "key": "体育",
@@ -1130,8 +1033,6 @@
       "name": "急救|网站",
       "type": 3,
       "api": "csp_FirstAidCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -1145,24 +1046,55 @@
       "ext": "https://cj.rycjapi.com/api.php/provide/vod/"
     },
     {
-      "key": "shangyue",
-      "name": "赏月|动漫",
+      "key": "modu",
+      "name": "魔都|网站",
       "type": 3,
-      "api": "csp_HBAnimeTsukimiCAT",
-      "searchable": 1,
-      "quickSearch": 1,
-      "style": {
-        "type": "rect",
-        "ratio": 0.75
-      }
+      "api": "csp_HBcms10CAT",
+      "ext": "https://www.mdzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "key": "zhinan",
+      "name": "指南|网站",
+      "type": 3,
+      "api": "csp_HBZhiNanCAT",
+      "ext": "https://4kzn.cc"
+    },
+    {
+      "key": "ikanbot",
+      "name": "爱看|网站",
+      "type": 3,
+      "api": "csp_HBIkanBotCAT"
+    },
+    {
+      "key": "xingchen",
+      "name": "星辰|网站",
+      "type": 3,
+      "api": "csp_HBXingChenCAT"
+    },
+    {
+      "key": "yingchao",
+      "name": "影巢|网站",
+      "type": 3,
+      "api": "csp_HBYingChaoCAT"
+    },
+    {
+      "key": "kankanji",
+      "name": "看看|网站",
+      "type": 3,
+      "api": "csp_HBKankanJiCAT"
+    },
+    {
+      "key": "fantuan",
+      "name": "饭团|网站",
+      "type": 3,
+      "api": "csp_HBFantuanCAT",
+      "ext": "{\"psid\":\"e48bba1577cca67549762b27bd1f6528\"}"
     },
     {
       "key": "xifan",
       "name": "稀饭|动漫",
       "type": 3,
       "api": "csp_HBxifanCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -1179,7 +1111,6 @@
       "name": "花子|动漫",
       "type": 3,
       "api": "csp_HBAnimeHuaziCAT",
-      "searchable": 0,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -1190,8 +1121,6 @@
       "name": "吉里|动漫",
       "type": 3,
       "api": "csp_HBAnimeGiriCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -1214,27 +1143,19 @@
       "name": "囧次|动漫",
       "type": 3,
       "api": "csp_HBJCYCAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1,
       "ext": "https://jcy.jciyuan.com"
     },
     {
       "key": "aki",
       "name": "Aki动漫|动漫",
       "type": 3,
-      "api": "csp_HBAkiAnimeCAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1
+      "api": "csp_HBAkiAnimeCAT"
     },
     {
       "key": "kkk",
       "name": "KKK|动漫",
       "type": 3,
       "api": "csp_HB4KAnimeCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -1245,8 +1166,6 @@
       "name": "漫国|动漫",
       "type": 3,
       "api": "csp_HBAnimeGHGCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -1257,8 +1176,6 @@
       "name": "热剧|日韩",
       "type": 3,
       "api": "csp_HBReJuTVCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -1269,20 +1186,17 @@
       "name": "七味|网站",
       "type": 3,
       "api": "csp_HBQiWeiCAT",
-      "searchable": 0,
-      "quickSearch": 0,
       "style": {
         "type": "rect",
         "ratio": 0.75
-      }
+      },
+      "ext": "https://www.75avi.com"
     },
     {
       "key": "wbbb",
       "name": "歪比|网站",
       "type": 3,
       "api": "csp_HBWaBiBaBuCAT",
-      "searchable": 0,
-      "quickSearch": 0,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -1293,12 +1207,21 @@
       "name": "奈飞|网站",
       "type": 3,
       "api": "csp_HBNfgcCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
       }
+    },
+    {
+      "key": "saohuo",
+      "name": "骚火|网站",
+      "type": 3,
+      "api": "csp_HBSaoHuoCAT",
+      "style": {
+        "type": "rect",
+        "ratio": 0.75
+      },
+      "ext": "http://shdy5.us"
     },
     {
       "key": "磁力",
@@ -1312,8 +1235,6 @@
       "name": "美剧|磁力",
       "type": 3,
       "api": "csp_HBMeijuMiCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -1324,8 +1245,6 @@
       "name": "电影港|磁力",
       "type": 3,
       "api": "csp_HBDianYingGCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -1336,8 +1255,6 @@
       "name": "看球通|体育",
       "type": 3,
       "api": "csp_HBSportAiCAT",
-      "searchable": 0,
-      "quickSearch": 0,
       "ext": "CxsyWQQ3KhkrCwFYD1E+WSgBWEg="
     },
     {
@@ -1345,8 +1262,6 @@
       "name": "咖啡|体育",
       "type": 3,
       "api": "csp_HBSportAiCAT",
-      "searchable": 0,
-      "quickSearch": 0,
       "ext": "CxsyWQQ3KhkrCwFYD1A+BDs4AxwEMFMM"
     },
     {
@@ -1354,8 +1269,6 @@
       "name": "瓜子|体育",
       "type": 3,
       "api": "csp_HBSportAiCAT",
-      "searchable": 0,
-      "quickSearch": 0,
       "ext": "CxsyWQQ3KhkrCwFYNFEuAQQCAxwEMFMM"
     },
     {
@@ -1363,8 +1276,6 @@
       "name": "飞球|体育",
       "type": 3,
       "api": "csp_HBSportAiCAT",
-      "searchable": 0,
-      "quickSearch": 0,
       "ext": "CxsyWQQ3KhkrCwFYNA8uGQI4BEQrD14M"
     },
     {
@@ -1372,8 +1283,6 @@
       "name": "星芽|短剧",
       "type": 3,
       "api": "csp_HBmengyaCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -1384,8 +1293,6 @@
       "name": "好看|短剧",
       "type": 3,
       "api": "csp_HBhaokanCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -1402,8 +1309,6 @@
       "name": "七猫|短剧",
       "type": 3,
       "api": "csp_HBQimaoCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -1414,8 +1319,6 @@
       "name": "围观|短剧",
       "type": 3,
       "api": "csp_HBWeiguanCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 0.75
@@ -1426,16 +1329,40 @@
       "name": "七猫漫|短剧",
       "type": 3,
       "api": "csp_HBManJuCAT",
-      "searchable": 1,
-      "quickSearch": 1,
       "ext": "DTUUHTg4UEg="
+    },
+    {
+      "key": "juxiaoman",
+      "name": "小满|短剧",
+      "type": 3,
+      "api": "csp_HBJuXiaoManCAT",
+      "style": {
+        "type": "rect",
+        "ratio": 0.667
+      }
+    },
+    {
+      "key": "banxia",
+      "name": "半夏|短剧",
+      "type": 3,
+      "api": "csp_HBBanXiaCAT"
+    },
+    {
+      "key": "xifanju",
+      "name": "喜番|漫短",
+      "type": 3,
+      "api": "csp_HBXiFanJuCAT",
+      "ext": "CyUUBDg4XEg=",
+      "style": {
+        "type": "rect",
+        "ratio": 0.75
+      }
     },
     {
       "key": "erge_baobao",
       "name": "宝宝|儿歌",
       "type": 3,
       "api": "csp_HBErGeCAT",
-      "searchable": 0,
       "ext": "CxsyWQQ3KhkrCwFYNw8+HzgCLgMrD14M",
       "style": {
         "type": "rect",
@@ -1447,7 +1374,6 @@
       "name": "贝贝|儿歌",
       "type": 3,
       "api": "csp_HBErGeCAT",
-      "searchable": 0,
       "ext": "CxsyWQQ3KhkrCwFYNw8uGQVdLRwEMFMM",
       "style": {
         "type": "rect",
@@ -1459,12 +1385,23 @@
       "name": "兔兔|儿歌",
       "type": 3,
       "api": "csp_HBErGeCAT",
-      "searchable": 0,
       "ext": "CxsyWQQ3KhkrCwFYCiouWQU8Ikw=",
       "style": {
         "type": "rect",
         "ratio": 1.778
       }
+    },
+    {
+      "key": "beilehu",
+      "name": "贝乐虎|儿歌",
+      "type": 3,
+      "api": "csp_HBBeiLeHuCAT"
+    },
+    {
+      "key": "tuxiaobei",
+      "name": "兔小贝|儿歌",
+      "type": 3,
+      "api": "csp_HBTuXiaoBeiCAT"
     },
     {
       "key": "HB36DJ",
@@ -1477,21 +1414,34 @@
       "name": "歌曲|歌曲",
       "type": 3,
       "api": "csp_HBDJ111CAT",
-      "searchable": 1,
-      "filterable": 1,
-      "quickSearch": 1,
       "style": {
         "type": "rect",
         "ratio": 1
       }
     },
     {
+      "key": "djuu",
+      "name": "呦呦DJ|歌曲",
+      "type": 3,
+      "api": "csp_HBDjuuCAT"
+    },
+    {
+      "key": "yiting",
+      "name": "易听|音乐",
+      "type": 3,
+      "api": "csp_HBYiTingCAT"
+    },
+    {
+      "key": "kuting",
+      "name": "酷听|音乐",
+      "type": 3,
+      "api": "csp_HBKuTingCAT"
+    },
+    {
       "key": "push_agent",
       "name": "手机|推送",
       "type": 3,
       "api": "csp_PushCAT",
-      "searchable": 0,
-      "filterable": 0,
       "changeable": 0
     },
     {
